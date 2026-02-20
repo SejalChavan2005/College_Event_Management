@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffffff, #f5f7fa);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+  padding: 20px;
+}
+
+.admin-header {
+  position: fixed;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  height: 70px;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  z-index: 10;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.admin-header h1 {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+#logoutBtn {
+  padding: 10px 20px;
+  background-color: #ffffff;
+  color: #6a11cb;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  width: auto;
+}
+
+#logoutBtn:hover {
+  background-color: #f3f3f3;
+  transform: scale(1.05); /* Scale effect added */
+}
+
+/* Hero Section */
+.hero {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  margin-top: 60px; /* Adds space after header */
+  margin-left: 0px;
+  margin-right: 0px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+/* Operation Cards */
+.card-group {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 30px; /* Adjusts space between hero and cards */
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #374151;
+}
+
+.inputField {
+  height: 50px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  padding: 0 15px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  width: 100%;
+}
+
+#downloadBtn {
+  background-color:  #6a11cb;
+  color: white;
+}
+
+#downloadBtn:hover {
+  transform: scale(1.05); /* Scale effect added */
+}
+
+#deleteBtn {
+  background-color:  #6a11cb;
+  color: white;
+}
+
+#deleteBtn:hover {
+  transform: scale(1.05); /* Scale effect added */
+}
+
+#addEventBtn {
+  background-color:  #6a11cb;
+  color: white;
+  margin-top: 80px;
+}
+
+#addEventBtn:hover {
+  transform: scale(1.05); /* Scale effect added */
+}
+#deleteEventBtn{
+  background-color:  #6a11cb;
+  color: white;
+}
+#deleteEventBtn:hover {
+  transform: scale(1.05); /* Scale effect added */
+}

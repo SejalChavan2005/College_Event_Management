@@ -1,0 +1,152 @@
+/* Reset & Base */
+body {
+  height: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: inherit;
+}
+
+/* Layout */
+.outer {
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(231, 214, 214);
+}
+
+.container {
+  margin: auto;
+  max-width: 1200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.inner {
+  height: 80%;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 25px;
+}
+
+/* Left Panel */
+.left {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url("./images/event2.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+/* Right Panel */
+.right {
+  width: 50%;
+  height: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Form */
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  color: gray;
+}
+
+.input {
+  width: 75%;
+  height: 40px;
+  border-radius: 10px;
+  padding: 5px;
+  color: black;
+  border: 1.5px solid rgb(178, 177, 177);
+}
+
+/* Button Shared Style */
+button {
+  width: 75%;
+  height: 40px;
+  border-radius: 10px;
+  padding: 0 10px;
+  font: 1em sans-serif;
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgb(61, 58, 58);
+  background-color: #e0e0e0;
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+  background-color: transparent;
+  color: black;
+  border: 1px solid black;
+}
+
+/* Google Button Specific */
+.google-signin-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  width: 100%;
+}
+
+.google-signin-btn {
+  all: unset;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 40px;
+  width: 75%;
+  border-radius: 10px;
+  background-color: #e0e0e0;
+  color: black;
+  font: 1em sans-serif;
+  font-weight: normal;
+  border: 2px solid rgb(61, 58, 58);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.google-signin-btn:hover {
+  background-color: transparent;
+  color: black;
+  border: 1px solid black;
+}
+
+/* Google Logo */
+.google-logo {
+  width: 35px;
+  margin-right: 10px;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sports Week Registration</title>
+  <link rel="stylesheet" href="sportsform.css" />
+</head>
+<body>
+  <div class="outer">
+    <div class="container">
+      <!-- Title inside the form container -->
+      <div class="form-title-wrapper">
+        <h2 class="form-title">Sports Registration Form</h2>
+      </div>
+
+      <form id="sportsForm">
+        <div class="form-layout">
+          <!-- Left Column -->
+          <div class="column">
+            <input type="text" class="input" id="name" name="name" placeholder="Full Name" required />
+            <input type="email" class="input" id="email" name="email" placeholder="Email" required />
+            <input type="text" class="input" id="phone" name="phone" placeholder="Phone Number" required />
+            <input type="text" class="input" id="rollno" name="rollno" placeholder="Roll No." required />
+          </div>
+
+          <!-- Right Column -->
+          <div class="column">
+            <select class="input" id="class" name="class" required>
+              <option value="" disabled selected>Class</option>
+              <option value="F.E">F.E</option>
+              <option value="S.E">S.E</option>
+              <option value="T.E">T.E</option>
+              <option value="B.E">B.E</option>
+            </select>
+
+            <select class="input" id="branch" name="branch" required>
+              <option value="" disabled selected>Branch</option>
+              <option value="COMP">COMP</option>
+              <option value="IT">IT</option>
+              <option value="ENTC">ENTC</option>
+            </select>
+
+            <select class="input" id="event" name="event" required>
+              <option value="" disabled selected>Select Event</option>
+              <option value="Football">Football</option>
+              <option value="Basketball">Basketball</option>
+              <option value="Cricket">Cricket</option>
+              <option value="Badminton">Badminton</option>
+              <option value="Volleyball">Volleyball</option>
+              <option value="Table Tennis">Table Tennis</option>
+            </select>
+            
+
+            <button type="submit">Submit</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="sportsinput.js" type="module"></script>
+</body>
+</html>

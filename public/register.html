@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechFest Registration</title>
+  <link rel="stylesheet" href="sportsform.css" />
+</head>
+<body>
+  <div class="outer">
+    <div class="container">
+      <div class="form-title-wrapper">
+        <h2 class="form-title">Registration Form</h2>
+      </div>
+
+      <form id="techfestForm">
+        <div class="form-layout">
+          <div class="column">
+            <input type="text" class="input" id="name" name="name" placeholder="Full Name" required />
+            <input type="email" class="input" id="email" name="email" placeholder="Email" required />
+            <input type="text" class="input" id="phone" name="phone" placeholder="Phone Number" required />
+            <input type="text" class="input" id="rollno" name="rollno" placeholder="Roll No." required />
+          </div>
+
+          <div class="column">
+            <select class="input" id="class" name="class" required>
+              <option value="" disabled selected>Class</option>
+              <option value="F.E">F.E</option>
+              <option value="S.E">S.E</option>
+              <option value="T.E">T.E</option>
+              <option value="B.E">B.E</option>
+            </select>
+
+            <select class="input" id="branch" name="branch" required>
+              <option value="" disabled selected>Branch</option>
+              <option value="COMP">COMP</option>
+              <option value="IT">IT</option>
+              <option value="ENTC">ENTC</option>
+            </select>
+
+            
+            <input type="text" class="input" id="event" name="event" placeholder="Event Name(eg.Participant/Volunteer[competition name])" required />
+
+            <button type="submit">Submit</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="techfestform.js" type="module"></script>
+</body>
+</html>

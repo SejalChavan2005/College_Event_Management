@@ -1,0 +1,121 @@
+/* Reset base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #fceff9, #e6f7ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  animation: fadeIn 1s ease-in-out;
+  padding: 20px;
+}
+
+/* Container Styling */
+.container {
+  background: white;
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 360px;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #4b4b4b;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+/* Inputs & Textarea */
+input, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  background-color: #fafafa;
+  transition: box-shadow 0.3s ease, border 0.3s ease;
+  font-size: 14px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border: 1px solid #a4d4ff;
+  box-shadow: 0 0 8px rgba(164, 212, 255, 0.5);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color:  #6a11cb;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* Message */
+#message {
+  margin-top: 16px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Smooth animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  input, textarea {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  button {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  #message {
+    font-size: 13px;
+  }
+}
